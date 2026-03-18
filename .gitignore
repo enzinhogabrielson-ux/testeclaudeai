@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.mp4
+output/
+.DS_Store
